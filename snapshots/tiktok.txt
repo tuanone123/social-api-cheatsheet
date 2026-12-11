@@ -4,7 +4,8 @@ Changelog
 Introduction
 /
 Changelog
-Last updated August 26, 2026
+Last updated December 11, 2026
+November 19, 2026
 August 25, 2026
 August 19, 2026
 June 4, 2026
@@ -51,6 +52,14 @@ February 21, 2023
 On this page
 Changelog
 This document describes major and critical changes made to TikTok for Developer products and documentation. Please note that this document is not an exhaustive list of all changes.
+#
+November 19, 2026
+Product
+Data Portability API: Added a Caption field to the
+Activity
+and
+All data
+scopes.
 #
 August 25, 2026
 Product
@@ -328,8 +337,8 @@ Product
 Research API: Launched Research API to US non-profit academic institutions. Learn more
 here
 .
-Was this document helpful?
 On this page
+November 19, 2026
 August 25, 2026
 August 19, 2026
 June 4, 2026
@@ -373,4 +382,4 @@ March 22, 2023
 March 16, 2023
 March 2, 2023
 February 21, 2023
-August 25, 2026
+November 19, 2026
